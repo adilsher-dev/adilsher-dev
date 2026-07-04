@@ -1,3 +1,16 @@
+# 💫 Hi 👋, I'm Adil Sher
+**A passionate Software Engineer || Backend Engineer || Naam to Suna hi hoga**
+
+Email Me 👉 ✉️ **saajidali2789@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on:** DSA TRACKER PROJECT
+- 🌱 **I’m currently learning:** Spring Boot
+- 👯 **I’m looking to collaborate on:** ----
+- 🤔 **I’m looking for help with:** Seniors
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** saajidali2789@gmail.com
+- 😄 **Pronouns:** Sher
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adil_sher7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adil-sher) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saajidali2789@gmail.com) 
